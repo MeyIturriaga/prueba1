@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calificar Producto</title>
+    <link rel="stylesheet" href="pgweb2t3.css">
+</head>
+<body>
+    <h1>Calificar Producto</h1>
+    <div id="resenas">
+        <h2>Calificar Productos</h2>
+        <form action="reseña.php" method="post">
+            <label for="producto">Producto a calificar:</label>
+            <select id="producto" name="producto" required>
+                <option value="">Seleccionar</option>
+                <option value="Notebook Lenovo">Notebook Lenovo</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Tablet Apple">Tablet Apple</option>
+                <option value="Mouse">Mouse</option>
+                <option value="Audífonos">Audífonos</option>
+                <option value="Teclado">Teclado</option>
+                <option value="Pesas">Pesas</option>
+                <option value="Pelota de fútbol">Pelota de fútbol</option>
+            </select>
+
+            <label for="calificacion">Calificacion 1 a 5 estrellas*:</label>
+            <select id="calificacion" name="calificacion" required>
+                <option value="">Seleccionar</option>
+                <option value="1">1 Estrella</option>
+                <option value="2">2 Estrellas</option>
+                <option value="3">3 Estrellas</option>
+                <option value="4">4 Estrellas</option>
+                <option value="5">5 Estrellas</option>
+            </select>
+
+            <label for="comentario">Reseña*:</label>
+            <textarea id="comentario" name="comentario" rows="4" required></textarea>
+
+            <button type="submit">Enviar reseña</button>
+        </form>
+        campos con * son obligatorios
+    </div>
+</body>
+</html>

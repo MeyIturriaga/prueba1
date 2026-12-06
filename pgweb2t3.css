@@ -1,0 +1,270 @@
+.search-container {
+ text-align: center;
+ margin-top: 20px;
+}
+#results-container {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 15px;
+ margin-top: 20px;
+}
+
+#results-container > div {
+ border: 5px solid #011;
+ border-radius: 10px;
+ padding: 16px;
+ background-color: #fff;
+}
+
+#promociones,
+#carrito {
+ margin: 20px auto;
+}
+
+#carrito {
+ box-sizing: border-box;
+ width: min(90%, 400px);    
+ padding: 16px;
+ border: 5px solid #011;
+ border-radius: 10px;
+ background-color: #fff;
+ box-shadow: 0 3px 8px #00000033;
+}
+
+body {
+text-align: center;
+background-color: hsl(202, 97%, 48%);
+font-family: Arial, sans-serif;
+}
+
+#resenas {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ align-items: center;
+ gap: 10px;
+ box-sizing: border-box;
+ width: min(90%, 520px);
+ margin: 20px auto;
+ padding: 20px;
+ border: 5px solid #011;
+ border-radius: 10px;
+ background-color: #fff;
+}
+
+#resenas h2 {
+ flex-basis: 100%;
+}
+
+#resenas form {
+ display: flex;
+ flex: 1 1 280px;
+ flex-direction: column;
+ gap: 10px;
+}
+
+#resenas br {
+ display: none;
+}
+
+#resenas input,
+#resenas select,
+#resenas textarea,
+#resenas button {
+ box-sizing: border-box;
+ width: 100%;
+ padding: 10px;
+}
+
+nav ul {
+ list-style: none;
+ padding: 0;
+}
+
+nav li {
+ display: flex;
+ justify-content: center;
+ margin-top: 20px;
+}
+
+nav a {
+ display: flex;
+ padding: 10px 18px;
+ border: 2px solid #011;
+ border-radius: 8px;
+ background-color: #fff;
+ color: #011;
+ text-decoration: none;
+}
+
+nav form {
+ margin: 0;
+}
+
+nav button {
+ padding: 10px 18px;
+ border: 2px solid #011;
+ border-radius: 8px;
+ background-color: #fff;
+ color: #011;
+ font: inherit;
+ cursor: pointer;
+}
+
+#formulariopedido {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ align-items: center;
+ gap: 10px;
+ box-sizing: border-box;
+ width: min(90%, 520px);
+ margin: 20px auto;
+ padding: 20px;
+ border: 5px solid #011;
+ border-radius: 10px;
+ background-color: #fff;
+}
+
+#formulariopedido h2 {
+ flex-basis: 100%;
+}
+
+#formulariopedido form {
+ display: flex;
+ flex: 1 1 280px;
+ flex-direction: column;
+ gap: 10px;
+}
+
+#formulariopedido br {
+ display: none;
+}
+
+#formulariopedido input,
+#formulariopedido select,
+#formulariopedido textarea,
+#formulariopedido button {
+ box-sizing: border-box;
+ width: 100%;
+ padding: 10px;
+}
+
+
+#pedidos {
+ display: flex;
+ flex-direction: column;
+ align-items: stretch;
+ gap: 10px;
+ box-sizing: border-box;
+ width: min(90%, 520px);
+ margin: 20px auto;
+ padding: 20px;
+ text-align: left;
+ border: 5px solid #011;
+ border-radius: 10px;
+ background-color: #fff;
+}
+
+#pedidos h2 {
+ margin: 0;
+ text-align: center;
+}
+
+#pedidos form {
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+}
+
+#pedidos p {
+ margin: 4px 0;
+ overflow-wrap: anywhere;
+}
+
+#pedidos input,
+#pedidos select,
+#pedidos textarea,
+#pedidos button {
+ box-sizing: border-box;
+ width: 100%;
+ padding: 10px;
+}
+
+#pedidos a {
+ align-self: center;
+ padding: 10px 18px;
+ border: 2px solid #011;
+ border-radius: 8px;
+ background-color: #fff;
+ color: #011;
+ text-decoration: none;
+}
+
+#gestion {
+ box-sizing: border-box;
+ width: min(94%, 900px);
+ margin: 20px auto;
+}
+
+.formulariosagregar {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 16px;
+ margin-top: 16px;
+}
+
+.formulariosagregar form {
+ display: flex;
+ flex: 1 1 280px;
+ flex-direction: column;
+ gap: 8px;
+ max-width: 400px;
+ padding: 14px;
+ border: 2px solid #011;
+ border-radius: 8px;
+ background-color: #fff;
+}
+
+.formulariosagregar h2 {
+ margin: 0;
+ text-align: center;
+}
+
+.formulariosagregar input,
+.formulariosagregar select,
+.formulariosagregar textarea,
+.formulariosagregar button {
+ box-sizing: border-box;
+ width: 100%;
+ padding: 8px;
+}
+
+.tabla-gestion {
+ overflow-x: auto;
+ margin: 10px 0 20px;
+ padding: 16px;
+ border: 5px solid #011;
+ border-radius: 10px;
+ background-color: #fff;
+}
+
+.tabla-gestion table {
+ width: 100%;
+ border-collapse: collapse;
+ background-color: #fff;
+}
+
+.tabla-gestion th,
+.tabla-gestion td {
+ padding: 8px;
+ border: 1px solid #011;
+ text-align: left;
+}
+
+.mensaje-registro {
+ padding: 10px;
+ text-align: center;
+}
